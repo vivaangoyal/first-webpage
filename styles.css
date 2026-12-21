@@ -19,3 +19,12 @@ a {
   margin-top: 20px;
   background-color: #1f2937;
 }
+body.light-mode {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body.light-mode .bio-box {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+}
